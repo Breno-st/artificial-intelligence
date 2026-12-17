@@ -134,3 +134,5 @@ __MACOSX/
 nenv/
 .vscode/
 *.pkl
+*.pdf
+aima-python3.zip
